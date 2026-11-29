@@ -302,20 +302,24 @@ button:focus-visible,a:focus-visible {
     color: #FFD85C;
 }
 .hero-image {
+    width: 40%;
     display: flex;
     justify-content: center;
     align-items: center;
-    overflow: hidden;
+    background: transparent;
+    overflow: visible;
 }
 
 .hero-image img {
     display: block;
     width: 100%;
     height: auto;
+    max-width: 450px;
     object-fit: contain;
     object-position: center;
-    margin: 0 auto;
     position: static;
     transform: none;
+    margin: 0;
+    padding: 0;
     mix-blend-mode: multiply;
 }
