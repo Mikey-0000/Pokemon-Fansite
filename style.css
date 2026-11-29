@@ -348,3 +348,28 @@ a:focus-visible {
         transition: none;
     }
 }
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 15px;
+}
+
+nav .nav-logo {
+    flex: 0 0 35px;
+}
+
+nav img {
+    width: 35px !important;
+    height: 35px !important;
+    max-width: 35px;
+    object-fit: contain;
+    display: block;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    object-fit: contain;
+}
